@@ -14,8 +14,8 @@ browser through [JupyterLite](https://jupyterlite.readthedocs.io): nothing to in
    ↓ opens the optional slides below a slide (the two videos), Esc shows an overview.
 
 Python code cells run in the browser (Pyodide), so the first run takes a few seconds to load.
-Your edits stay in your own browser only; reload the original from
-*Help → Reset Application State* if needed.
+Your edits stay in your own browser only, and every update of the site starts again from the
+published slides.
 
 ## What is in this repository
 

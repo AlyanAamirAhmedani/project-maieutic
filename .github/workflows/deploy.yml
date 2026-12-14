@@ -28,6 +28,8 @@ jobs:
         run: jupyter lite build --contents content --output-dir dist
       - name: Open the slides from the site's front page
         run: python tools/open_slides_first.py dist Project_Maieutic.ipynb
+      - name: Start every visitor from the published slides
+        run: python tools/fresh_storage.py dist "$GITHUB_SHA"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist
